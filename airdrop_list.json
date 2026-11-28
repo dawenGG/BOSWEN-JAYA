@@ -1,35 +1,35 @@
 {
-  "timestamp": 1795884480.419958,
-  "update_terakhir": "28 Nov 23:48 WIB",
-  "ringkasan": "Fokus utama perburuan airdrop hari ini didominasi oleh partisipasi testnet tanpa modal di sektor Layer-2/Layer-1 baru serta pengumpulan poin ekosistem Solana dan Base.",
+  "timestamp": 1795895532.563261,
+  "update_terakhir": "29 Nov 02:52 WIB",
+  "ringkasan": "Fokus hari ini tertuju pada ekosistem L2 dan infrastruktur baru yang sedang agresif memberikan insentif poin sebelum peluncuran token.",
   "items": [
     {
       "nama": "Monad Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim faucet testnet resmi Monad lalu lakukan transaksi swap dan bridge secara rutin di dApp ekosistemnya. Selalu verifikasi link faucet dari akun Twitter/Discord resmi untuk menghindari situs phishing."
+      "langkah": "Ikuti akun resmi di X dan pantau pengumuman peluncuran testnet publik. Pastikan hanya berinteraksi dengan link dari situs resmi untuk menghindari scam phising."
     },
     {
-      "nama": "Movement Labs Testnet",
+      "nama": "Base Ecosystem (Onchain Summer)",
+      "tipe": "Retroactive",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Lakukan bridge aset ke Base dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menjaga keamanan aset utama."
+    },
+    {
+      "nama": "Solana Ecosystem Points",
+      "tipe": "Poin",
+      "potensi": "Sedang",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Gunakan protokol DeFi di Solana yang memiliki program poin seperti Kamino atau Drift. Selalu cek izin (allowance) token di wallet Phantom secara berkala untuk mencegah drainer."
+    },
+    {
+      "nama": "Early L2 DeFi Protocols",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Hubungkan dompet ke testnet Movement, dapatkan token tes dari faucet, dan selesaikan quest interaksi smart contract di platform tes mereka. Gunakan dompet khusus (burner wallet) yang terpisah dari dompet aset utama Anda."
-    },
-    {
-      "nama": "Base Ecosystem & On-Chain Activity",
-      "tipe": "Retroactive / Poin",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan bridge ETH ke jaringan Base dan aktif berinteraksi dengan DEX atau quest ekosistem mingguan resmi Base. Hindari menandatangani transaksi (sign message) yang mencurigakan dan batasi token allowance secara berkala."
-    },
-    {
-      "nama": "Solana Ecosystem Point Program (Meteora/Sanctum)",
-      "tipe": "Poin",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Sediakan likuiditas skala kecil di pool Meteora atau staking LST di protokol Solana untuk mengumpulkan poin harian. Pastikan hanya menggunakan dApp yang terdaftar di akun resmi Solana dan rajin melakukan revoke approval."
+      "langkah": "Cari proyek L2 baru yang sedang membuka fase testnet dan lakukan transaksi swap atau liquidity provision. Gunakan wallet khusus testnet yang tidak berisi aset asli untuk menghindari risiko smart contract exploit."
     }
   ]
 }
