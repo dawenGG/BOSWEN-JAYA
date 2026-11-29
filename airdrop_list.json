@@ -1,35 +1,35 @@
 {
-  "timestamp": 1795960981.487665,
-  "update_terakhir": "29 Nov 21:03 WIB",
-  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad saat ini menawarkan peluang airdrop dengan partisipasi aktif melalui testnet dan sistem poin.",
+  "timestamp": 1795974264.832889,
+  "update_terakhir": "30 Nov 00:44 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad saat ini menawarkan peluang airdrop dengan partisipasi aktif melalui sistem poin dan testnet.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet dari Discord resmi mereka dan lakukan interaksi swap di DEX yang tersedia di jaringan testnet. Pastikan hanya menggunakan wallet burner dan jangan pernah memasukkan seed phrase di situs pihak ketiga."
+      "langkah": "Ikuti akun resmi dan pantau peluncuran testnet publik untuk berinteraksi dengan dApps di ekosistemnya. Pastikan hanya menghubungkan wallet kosong khusus testnet untuk menghindari risiko drainer."
     },
     {
       "nama": "Base (Onchain Summer/Bridge)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset dari Ethereum ke Base menggunakan official bridge dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap. Selalu verifikasi URL situs melalui Twitter resmi Base untuk menghindari phising."
+      "langkah": "Lakukan bridge aset ke jaringan Base dan berinteraksi dengan protokol DeFi utama seperti Aerodrome atau Uniswap. Selalu verifikasi URL situs melalui Twitter resmi Base untuk menghindari phising."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi yang sedang menjalankan program poin di Solana seperti Kamino atau Drift untuk mendapatkan alokasi token di masa depan. Cek ulang kontrak pintar melalui platform audit seperti DefiLlama sebelum deposit."
+      "langkah": "Gunakan platform DeFi atau lending yang sedang menjalankan program poin di jaringan Solana. Gunakan wallet burner dan periksa izin (allowance) token secara berkala di Revoke.cash."
     },
     {
-      "nama": "Layer-2 New Protocols (Early Testnet)",
+      "nama": "Layer-2 New DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti kampanye di Galxe atau Layer3 yang terafiliasi dengan proyek L2 baru untuk mendapatkan poin partisipasi awal. Gunakan wallet khusus testnet yang tidak berisi aset utama untuk meminimalisir risiko keamanan."
+      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru mendapatkan pendanaan dan ikuti fase testnet-nya. Jangan pernah memasukkan seed phrase di situs web mana pun, cukup hubungkan wallet saja."
     }
   ]
 }
