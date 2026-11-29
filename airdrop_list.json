@@ -1,35 +1,35 @@
 {
-  "timestamp": 1795985379.871688,
-  "update_terakhir": "30 Nov 03:49 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan Solana sedang sangat aktif dengan sistem poin sebagai penentu utama alokasi airdrop di masa depan.",
+  "timestamp": 1795995888.457176,
+  "update_terakhir": "30 Nov 06:44 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di dApps yang tersedia di testnet. Pastikan hanya berinteraksi dengan link dari kanal resmi untuk menghindari phising."
+      "langkah": "Ikuti akun resmi di X, pantau pengumuman peluncuran testnet publik, dan segera lakukan transaksi di faucet resmi. Hindari link phising di kolom komentar dan hanya gunakan link dari situs resmi monad.xyz."
     },
     {
-      "nama": "Base (Onchain Summer/Bridge)",
+      "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
+      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan dApps populer seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menghindari risiko drainer."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi yang memiliki program poin seperti Kamino atau Drift untuk mendapatkan multiplier. Selalu cek izin akses wallet (revoke) setelah berinteraksi dengan protokol baru."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Selalu periksa izin (permission) di Phantom Wallet sebelum menyetujui transaksi apa pun."
     },
     {
       "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek L2 baru di platform agregator seperti L2Beat, lalu jalankan misi testnet mereka. Gunakan wallet khusus testnet yang tidak berisi aset asli untuk meminimalisir risiko."
+      "langkah": "Cari proyek L2 baru di platform seperti Layer3 atau Galxe dan selesaikan tugas sosial serta on-chain. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs testnet mana pun."
     }
   ]
 }
