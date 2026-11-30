@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796007524.789058,
-  "update_terakhir": "30 Nov 09:58 WIB",
-  "ringkasan": "Fokus hari ini tertuju pada ekosistem L2 dan blockchain baru yang sedang agresif memberikan insentif poin sebelum peluncuran token.",
+  "timestamp": 1796019288.432934,
+  "update_terakhir": "30 Nov 13:14 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad saat ini menjadi primadona untuk akumulasi poin dan partisipasi testnet awal dengan biaya minim.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti akun resmi Monad di X dan pantau pengumuman peluncuran testnet publik untuk berinteraksi dengan dApps mereka. Selalu gunakan wallet khusus testnet dan jangan pernah memasukkan seed phrase di situs pihak ketiga."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di dApps ekosistem Monad. Selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama Anda ke situs yang tidak terverifikasi."
     },
     {
       "nama": "Base (Onchain Summer/Poin)",
-      "tipe": "Poin",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau memecoin platform untuk mengumpulkan volume transaksi. Pastikan hanya berinteraksi dengan protokol yang memiliki TVL tinggi dan terverifikasi di DefiLlama."
-    },
-    {
-      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
-      "tipe": "Poin",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking SOL atau sediakan likuiditas di protokol DeFi berbasis Solana untuk mengakumulasi poin airdrop. Gunakan Phantom Wallet dan periksa URL situs secara teliti untuk menghindari phishing."
-    },
-    {
-      "nama": "Layer-2 Baru (Unannounced)",
       "tipe": "Retroactive",
-      "potensi": "Sedang",
+      "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan bridge resmi dan lakukan transaksi swap berkala di jaringan L2 yang baru mendapatkan pendanaan besar. Gunakan wallet burner (wallet khusus airdrop) untuk meminimalisir risiko jika terjadi exploit pada smart contract baru."
+      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan protokol DeFi seperti Aerodrome atau memegang NFT di jaringan Base. Pastikan hanya berinteraksi dengan dApps yang terdaftar di situs resmi base.org untuk menghindari phishing."
+    },
+    {
+      "nama": "Solana Ecosystem (Points Program)",
+      "tipe": "Poin",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin loyalitas. Cek selalu URL situs melalui Twitter resmi proyek untuk menghindari link scam yang marak di ekosistem Solana."
+    },
+    {
+      "nama": "Layer-2 New DeFi (Early Stage)",
+      "tipe": "Testnet Gratis",
+      "potensi": "Sedang",
+      "modal": "Gratis ($0)",
+      "langkah": "Ikuti kampanye di platform seperti Galxe atau Layer3 yang berkolaborasi dengan L2 baru untuk mendapatkan poin partisipasi. Jangan pernah memasukkan seed phrase wallet Anda di situs manapun, cukup hubungkan wallet saja."
     }
   ]
 }
