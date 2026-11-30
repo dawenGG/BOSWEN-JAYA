@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796065681.766205,
-  "update_terakhir": "01 Dec 02:08 WIB",
-  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat aktif.",
+  "timestamp": 1796080174.805556,
+  "update_terakhir": "01 Dec 06:09 WIB",
+  "ringkasan": "Ekosistem Layer-2 dan Solana sedang agresif memberikan insentif poin bagi pengguna awal sebelum peluncuran token.",
   "items": [
     {
-      "nama": "Monad Testnet",
+      "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi swap di DEX yang berjalan di testnet. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di testnet. Selalu gunakan wallet burner khusus untuk berinteraksi dengan dApps baru guna menghindari drainer."
     },
     {
-      "nama": "Base Ecosystem (Basenames)",
+      "nama": "Base (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Daftarkan nama domain .base di platform resmi dan jembatani aset dari Ethereum ke Base. Selalu gunakan wallet burner untuk berinteraksi dengan dApp baru demi keamanan aset utama."
+      "langkah": "Jembatani ETH ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau memecoin lokal. Pastikan hanya berinteraksi dengan kontrak yang terverifikasi di BaseScan."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi yang terintegrasi dengan program poin Solana seperti Kamino atau Drift. Periksa kembali izin akses wallet (revoke permissions) secara berkala di platform seperti Revoke.cash."
+      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Gunakan fitur 'Revoke' di Phantom wallet secara berkala untuk memutus akses dApps yang mencurigakan."
     },
     {
-      "nama": "Layer-2 DeFi Early Testnet",
+      "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti kampanye di Galxe atau Zealy yang terafiliasi dengan proyek L2 baru untuk mendapatkan peran awal. Jangan pernah memasukkan seed phrase di situs web mana pun, cukup hubungkan wallet saja."
+      "langkah": "Ikuti kampanye di Galxe atau Zealy untuk proyek L2 baru yang belum meluncurkan token. Jangan pernah memasukkan seed phrase di situs web mana pun, cukup hubungkan wallet saja."
     }
   ]
 }
