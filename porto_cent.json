@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 298.0,
-  "update_terakhir": "01 Dec 13:14 WIB",
-  "analisa_terakhir": "Tahan posisi SELL (Harga skrg: 1.0888 | SL: 1.09053 | TP: 1.08453)",
-  "posisi": {
-    "tipe": "SELL",
-    "entry": 1.08853,
-    "sl": 1.09053,
-    "tp": 1.08453
-  },
+  "saldo_usc": 296.0,
+  "update_terakhir": "01 Dec 16:37 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.09129) — RSI berada di level 71.72 yang menunjukkan kondisi jenuh beli (overbought) dan tidak memenuhi kriteria aturan trading.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "01 Dec 16:37 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 296.0
+    },
     {
       "waktu": "30 Nov 22:04 WIB",
       "status": "PROFIT +4.0 USC",
