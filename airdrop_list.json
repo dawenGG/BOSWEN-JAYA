@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796137726.766467,
-  "update_terakhir": "01 Dec 22:08 WIB",
-  "ringkasan": "Fokus perburuan hari ini tertuju pada ekosistem Layer-2 baru dan program poin testnet yang masih berada di fase awal tanpa token.",
+  "timestamp": 1796155015.086014,
+  "update_terakhir": "02 Dec 02:56 WIB",
+  "ringkasan": "Fokus hari ini tertuju pada ekosistem Layer-2 dan infrastruktur baru yang sedang agresif membagikan poin untuk menarik likuiditas.",
   "items": [
     {
-      "nama": "Monad Testnet",
+      "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim faucet testnet resmi di Discord mereka dan lakukan beberapa transaksi swap harian. Gunakan wallet burner khusus testnet untuk menghindari risiko scam."
+      "langkah": "Ikuti akun resmi di X dan pantau pengumuman peluncuran testnet publik untuk berinteraksi dengan dApps mereka. Pastikan hanya menggunakan link dari situs resmi monad.xyz untuk menghindari phising."
     },
     {
-      "nama": "Base Ecosystem Points",
+      "nama": "Base (Onchain Summer/Poin)",
+      "tipe": "Retroactive",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap untuk membangun volume transaksi. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menjaga keamanan aset utama."
+    },
+    {
+      "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Berinteraksi dengan dApp native baru di jaringan Base yang belum memiliki token untuk mengumpulkan poin ekosistem. Pastikan hanya mengakses tautan resmi dari DefiLlama untuk menghindari phishing."
+      "langkah": "Lakukan staking SOL atau sediakan likuiditas di protokol DeFi yang memiliki program poin seperti Kamino atau Drift. Selalu verifikasi kontrak pintar di Solscan sebelum melakukan deposit aset."
     },
     {
-      "nama": "Solana Ecosystem Campaign",
-      "tipe": "Poin",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Ikuti program poin terbaru di protokol lending dan perp DEX terkemuka di Solana dengan volume wajar. Revoke izin kontrak pintar secara berkala menggunakan Burn.sy atau Solana Beach."
-    },
-    {
-      "nama": "Layer-2 Early Testnet",
+      "nama": "Layer-2 DeFi (Early Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Lakukan bridging aset testnet ke jaringan L2 baru dan coba fitur-fitur utamanya seperti staking dan minting NFT. Jangan pernah memasukkan private key atau seed phrase ke situs web pihak ketiga."
+      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru mendapat pendanaan dan klaim faucet testnet untuk mencoba fitur swap atau lending. Jangan pernah memasukkan seed phrase wallet utama ke situs testnet manapun."
     }
   ]
 }
