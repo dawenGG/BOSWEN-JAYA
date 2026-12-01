@@ -1,7 +1,7 @@
 {
   "saldo_usc": 298.0,
-  "update_terakhir": "01 Dec 06:09 WIB",
-  "analisa_terakhir": "SELL (Harga 1.08853) [Mode Simulasi] — EMA20 berada di bawah EMA50 dan RSI 38.49 berada dalam rentang area jenuh jual untuk posisi sell.",
+  "update_terakhir": "01 Dec 08:36 WIB",
+  "analisa_terakhir": "Tahan posisi SELL (Harga skrg: 1.08893 | SL: 1.09053 | TP: 1.08453)",
   "posisi": {
     "tipe": "SELL",
     "entry": 1.08853,
