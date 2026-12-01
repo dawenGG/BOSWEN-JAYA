@@ -1,8 +1,13 @@
 {
   "saldo_usc": 296.0,
-  "update_terakhir": "01 Dec 19:10 WIB",
-  "analisa_terakhir": "HOLD (Harga 1.09174) — RSI berada di level jenuh beli (78.97) dan tidak memenuhi kriteria rentang untuk entri BUY maupun SELL.",
-  "posisi": null,
+  "update_terakhir": "01 Dec 22:08 WIB",
+  "analisa_terakhir": "SELL (Harga 1.08547) [Mode Simulasi] — EMA20 berada di bawah EMA50 dan RSI14 berada di level 35.12 yang memenuhi kriteria area oversold ringan untuk tren turun.",
+  "posisi": {
+    "tipe": "SELL",
+    "entry": 1.08547,
+    "sl": 1.08747,
+    "tp": 1.08147
+  },
   "riwayat": [
     {
       "waktu": "01 Dec 16:37 WIB",
