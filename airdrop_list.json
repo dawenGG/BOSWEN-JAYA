@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796080174.805556,
-  "update_terakhir": "01 Dec 06:09 WIB",
-  "ringkasan": "Ekosistem Layer-2 dan Solana sedang agresif memberikan insentif poin bagi pengguna awal sebelum peluncuran token.",
+  "timestamp": 1796097430.128117,
+  "update_terakhir": "01 Dec 10:57 WIB",
+  "ringkasan": "Fokus ekosistem Solana dan L2 baru sedang sangat aktif dengan sistem poin sebagai metrik utama alokasi airdrop.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di testnet. Selalu gunakan wallet burner khusus untuk berinteraksi dengan dApps baru guna menghindari drainer."
+      "langkah": "Ikuti faucet di Discord resmi mereka dan lakukan transaksi di dApps yang berjalan di testnet Monad. Pastikan hanya berinteraksi dengan link dari kanal resmi untuk menghindari phising."
     },
     {
-      "nama": "Base (Onchain Summer)",
+      "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Jembatani ETH ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau memecoin lokal. Pastikan hanya berinteraksi dengan kontrak yang terverifikasi di BaseScan."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk meminimalisir risiko jika berinteraksi dengan protokol baru."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Gunakan fitur 'Revoke' di Phantom wallet secara berkala untuk memutus akses dApps yang mencurigakan."
+      "langkah": "Lakukan staking SOL atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki sistem poin. Selalu periksa izin (permission) wallet sebelum menyetujui transaksi smart contract."
     },
     {
       "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti kampanye di Galxe atau Zealy untuk proyek L2 baru yang belum meluncurkan token. Jangan pernah memasukkan seed phrase di situs web mana pun, cukup hubungkan wallet saja."
+      "langkah": "Daftarkan diri di situs resmi proyek L2 baru dan selesaikan misi di platform seperti Galxe atau Zealy. Jangan pernah memasukkan seed phrase wallet utama Anda di situs web manapun."
     }
   ]
 }
