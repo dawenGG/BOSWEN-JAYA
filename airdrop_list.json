@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796224853.285827,
-  "update_terakhir": "02 Dec 22:20 WIB",
-  "ringkasan": "Fokus perburuan hari ini tertuju pada ekosistem Layer-2 baru dan program poin testnet yang masih berada di fase awal tanpa token.",
+  "timestamp": 1796241342.402143,
+  "update_terakhir": "03 Dec 02:55 WIB",
+  "ringkasan": "Fokus ekosistem L2 dan infrastruktur baru sedang masif memberikan insentif poin untuk menarik likuiditas awal.",
   "items": [
     {
-      "nama": "Monad Testnet",
+      "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim faucet testnet resmi di Discord mereka dan lakukan transaksi swap harian. Gunakan wallet burner khusus testnet untuk keamanan."
+      "langkah": "Daftar di website resmi dan ikuti faucet testnet untuk berinteraksi dengan dApps di ekosistemnya. Pastikan selalu gunakan wallet burner khusus testnet untuk menghindari risiko drainer."
     },
     {
-      "nama": "Base Ecosystem Points",
+      "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Berinteraksi dengan dApps DeFi terverifikasi di jaringan Base yang baru merilis program poin. Pastikan hanya akses link dari situs resmi."
+      "langkah": "Bridge ETH ke jaringan Base dan lakukan transaksi di protokol DeFi seperti Aerodrome atau Uniswap. Selalu verifikasi URL dApp melalui Twitter resmi untuk mencegah situs phishing."
     },
     {
-      "nama": "Solana Ecosystem Campaign",
-      "tipe": "Testnet Gratis / Poin",
+      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
+      "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Garap program poin terbaru di protokol lending dan perp DEX Solana menggunakan Phantom wallet. Cabut izin (revoke) kontrak setelah selesai."
+      "langkah": "Lakukan staking SOL atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki sistem poin. Gunakan wallet terpercaya seperti Phantom dan jangan pernah berikan seed phrase kepada siapapun."
     },
     {
-      "nama": "Layer-2 Testnet Tanpa Token Baru",
-      "tipe": "Testnet Gratis",
+      "nama": "Layer-2 DeFi (Early Stage)",
+      "tipe": "Retroactive",
       "potensi": "Sedang",
-      "modal": "Gratis ($0)",
-      "langkah": "Lakukan bridging aset testnet ke jaringan L2 baru dan coba fitur mint NFT serta staking mereka. Hindari menghubungkan wallet utama Anda."
+      "modal": "Gas Fee Kecil",
+      "langkah": "Cari proyek L2 baru yang baru saja mendapat pendanaan besar dan lakukan swap atau bridge secara rutin. Gunakan fitur 'Revoke' secara berkala untuk memutus akses kontrak yang mencurigakan."
     }
   ]
 }
