@@ -1,8 +1,13 @@
 {
   "saldo_usc": 300.0,
-  "update_terakhir": "03 Dec 15:25 WIB",
-  "analisa_terakhir": "HOLD (Harga 1.08104) — RSI berada di bawah ambang batas bawah untuk kondisi SELL dan EMA20 masih di bawah EMA50.",
-  "posisi": null,
+  "update_terakhir": "03 Dec 18:21 WIB",
+  "analisa_terakhir": "SELL (Harga 1.08272) [Mode Simulasi] — EMA20 berada di bawah EMA50 dan RSI 41.76 berada dalam rentang area jenuh jual untuk konfirmasi tren turun.",
+  "posisi": {
+    "tipe": "SELL",
+    "entry": 1.08272,
+    "sl": 1.08472,
+    "tp": 1.07872
+  },
   "riwayat": [
     {
       "waktu": "03 Dec 15:25 WIB",

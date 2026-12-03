@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796286346.25092,
-  "update_terakhir": "03 Dec 15:25 WIB",
-  "ringkasan": "Fokus hari ini tertuju pada ekosistem Layer-2 dan infrastruktur baru yang sedang agresif memberikan insentif poin sebelum peluncuran token.",
+  "timestamp": 1796296909.532839,
+  "update_terakhir": "03 Dec 18:21 WIB",
+  "ringkasan": "Fokus perburuan hari ini tertuju pada ekosistem Monad Testnet, program poin Solana, dan Layer-2 baru tanpa token dengan potensi reward besar.",
   "items": [
     {
-      "nama": "Monad (Testnet)",
+      "nama": "Monad Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti faucet di Discord resmi mereka dan lakukan transaksi di testnet. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
+      "langkah": "Klaim faucet DMON dari testnet resmi dan lakukan interaksi swap harian di dApp ekosistemnya. Selalu gunakan wallet burner khusus testnet untuk menghindari risiko drainer."
     },
     {
-      "nama": "Base (Onchain Summer)",
-      "tipe": "Retroactive",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
-    },
-    {
-      "nama": "Solana Ecosystem (Points Program)",
+      "nama": "Solana Ecosystem Points Program",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin. Selalu periksa izin kontrak (revoke permissions) setelah berinteraksi dengan protokol baru."
+      "langkah": "Gunakan protokol DeFi di Solana yang baru meluncurkan sistem poin untuk mengejar airdrop retroaktif. Pastikan hanya berinteraksi melalui tautan resmi yang terverifikasi di DefiLlama."
     },
     {
-      "nama": "Layer-2 DeFi New Project (Early Phase)",
+      "nama": "Base Layer-2 Early dApps",
+      "tipe": "Testnet Gratis / Poin",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Jembatani dana kecil ke jaringan Base dan gunakan dApp perpetual atau lending baru yang belum memiliki token. Cabut izin (revoke) kontrak pintar secara berkala lewat Revoke.cash demi keamanan."
+    },
+    {
+      "nama": "Emerging L2 Testnet Phase 1",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Daftar ke whitelist atau testnet fase awal proyek yang baru mendapat pendanaan besar. Gunakan email khusus dan wallet kosong (fresh wallet) untuk meminimalisir risiko drainer."
+      "langkah": "Daftar whitelist, sambungkan dompet burner, dan selesaikan misi testnet serta tugas sosial resmi mereka. Abaikan pesan DM dari 'support' untuk mencegah pencurian aset."
     }
   ]
 }
