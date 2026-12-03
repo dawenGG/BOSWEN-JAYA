@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796317170.459893,
-  "update_terakhir": "03 Dec 23:59 WIB",
-  "ringkasan": "Perburuan airdrop hari ini didominasi oleh testnet gratis berpendanaan besar seperti Monad dan Movement serta akumulasi poin ekosistem Solana dan Base yang terjangkau.",
+  "timestamp": 1796331761.350732,
+  "update_terakhir": "04 Dec 04:02 WIB",
+  "ringkasan": "Fokus likuiditas berpindah ke ekosistem Layer-2 dan infrastruktur baru dengan sistem poin sebagai metrik utama alokasi airdrop.",
   "items": [
     {
-      "nama": "Monad Testnet",
+      "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim token faucet di web resmi Monad lalu lakukan transaksi swap dan add liquidity di dApps ekosistemnya. Selalu gunakan burner wallet khusus testnet dan verifikasi tautan hanya dari Discord resmi."
+      "langkah": "Ikuti akun resmi di X, pantau perilisan faucet di Discord resmi, dan lakukan transaksi di dApps yang meluncur di testnet mereka. Selalu gunakan wallet burner (khusus testnet) untuk menghindari risiko drainer."
     },
     {
-      "nama": "Movement Labs Testnet",
-      "tipe": "Testnet Gratis",
-      "potensi": "Tinggi",
-      "modal": "Gratis ($0)",
-      "langkah": "Hubungkan dompet Move ke testnet Movement, klaim token uji coba, dan jalankan interaksi di protokol DeFi awal. Pastikan tidak pernah memberikan seed phrase atau mengklik tautan dApps dari kolom komentar media sosial."
-    },
-    {
-      "nama": "Base Ecosystem Points",
-      "tipe": "Retroactive / Poin",
+      "nama": "Base (Onchain Summer/Ecosystem)",
+      "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan swap berkala di DEX Base utama seperti Aerodrome dan selesaikan quest on-chain di platform resmi Guild Base. Periksa kembali batas persetujuan token (allowance) dan batalkan izin transaksi yang tidak dikenal."
+      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan protokol DeFi utama seperti Aerodrome atau Uniswap. Pastikan hanya berinteraksi dengan dApps yang memiliki TVL tinggi dan terverifikasi untuk menghindari scam."
     },
     {
-      "nama": "Solana Season (Meteora DLMM)",
+      "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
-      "potensi": "Tinggi",
+      "potensi": "Sedang",
       "modal": "Gas Fee Kecil",
-      "langkah": "Sediakan likuiditas pada pool dinamik Meteora untuk menabung poin poin harian ekosistem Solana secara aktif. Akses platform selalu dari bookmark browser utama untuk menghindari domain phishing yang menyerupai situs asli."
+      "langkah": "Gunakan protokol DeFi atau NFT marketplace di Solana yang memiliki program poin aktif. Verifikasi kontrak pintar melalui Solscan sebelum melakukan staking atau deposit aset."
+    },
+    {
+      "nama": "Layer-2 DeFi (Early Stage)",
+      "tipe": "Testnet Gratis",
+      "potensi": "Tinggi",
+      "modal": "Gratis ($0)",
+      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru saja mendapatkan pendanaan, lalu coba fitur swap dan liquidity provision di testnet. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs web proyek apa pun."
     }
   ]
 }
