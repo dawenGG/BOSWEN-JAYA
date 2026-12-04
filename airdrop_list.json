@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796385715.369471,
-  "update_terakhir": "04 Dec 19:01 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan blockchain baru sedang agresif memberikan insentif poin untuk menarik likuiditas sebelum peluncuran token.",
+  "timestamp": 1796396747.67836,
+  "update_terakhir": "04 Dec 22:05 WIB",
+  "ringkasan": "Fokus perburuan hari ini didominasi oleh testnet gratis Layer-1/Layer-2 berdana besar seperti Monad serta program poin ekosistem Solana dan Base yang ramah modal.",
   "items": [
     {
-      "nama": "Monad (Testnet)",
+      "nama": "Monad Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet dari Discord resmi mereka dan lakukan transaksi di aplikasi ekosistem yang tersedia. Gunakan wallet burner untuk keamanan ekstra dan hindari menghubungkan wallet utama."
+      "langkah": "Klaim token faucet dari Discord resmi Monad dan jalankan interaksi swap serta guild task di ekosistem terdaftarnya secara rutin. Selalu verifikasi domain situs dari akun X (Twitter) resmi untuk menghindari tautan phishing."
     },
     {
-      "nama": "Base (Onchain Summer/Poin)",
-      "tipe": "Retroactive",
+      "nama": "Movement Network",
+      "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan dApps populer seperti Aerodrome atau Uniswap. Pastikan hanya berinteraksi dengan smart contract yang terverifikasi di BaseScan."
+      "modal": "Gratis ($0)",
+      "langkah": "Hubungkan dompet ke testnet Movement, klaim token uji coba, dan selesaikan modul quest di platform Galxe atau dApps resmi. Gunakan dompet khusus perburuan (burner wallet) untuk mengisolasi risiko keamanan dari dompet utama."
     },
     {
-      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
+      "nama": "Solana Ecosystem Points (Sanctum / LSTs)",
       "tipe": "Poin",
       "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking atau lending aset di platform ekosistem Solana yang memiliki sistem poin. Selalu cek URL resmi melalui Twitter terverifikasi untuk menghindari situs phishing."
+      "modal": "Modal Kecil",
+      "langkah": "Lakukan staking SOL menjadi Liquid Staking Tokens (LST) di platform ekosistem untuk mengumpulkan poin reward harian. Putuskan koneksi dompet (revoke access) secara berkala setelah selesai berinteraksi dengan dApps."
     },
     {
-      "nama": "Layer-2 DeFi (Early Testnet)",
-      "tipe": "Testnet Gratis",
+      "nama": "Base DeFi Protocol (Retroactive)",
+      "tipe": "Retroactive / Poin",
       "potensi": "Sedang",
-      "modal": "Gratis ($0)",
-      "langkah": "Ikuti fase testnet proyek L2 baru dengan mencoba fitur swap dan liquidity provision menggunakan token faucet. Jangan pernah memasukkan seed phrase di situs web manapun."
+      "modal": "Gas Fee Kecil",
+      "langkah": "Bridge sedikit ETH ke jaringan Base dan lakukan transaksi swap serta penyediaan likuiditas pada dApps DeFi fase awal yang belum rilis token. Hindari mengklik tautan dari iklan Google Sponsored saat mencari dApps Base."
     }
   ]
 }
