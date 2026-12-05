@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796475532.994563,
-  "update_terakhir": "05 Dec 19:58 WIB",
-  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan mekanisme poin yang sangat aktif.",
+  "timestamp": 1796489325.314248,
+  "update_terakhir": "05 Dec 23:48 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di testnet. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
+      "langkah": "Ikuti akun Twitter resmi dan join Discord mereka untuk mendapatkan peran awal. Pantau peluncuran testnet publik dan lakukan transaksi rutin di dApps ekosistemnya untuk kualifikasi."
     },
     {
       "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan dApps di jaringan Base dan lakukan bridging aset secara rutin. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menjaga keamanan aset utama."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap. Selalu gunakan wallet burner untuk berinteraksi dengan dApps baru guna menghindari drainer."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Stake SOL atau gunakan protokol DeFi di ekosistem Solana yang memiliki program poin. Selalu periksa izin (permissions) wallet sebelum menghubungkan ke situs web baru."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Pastikan hanya menghubungkan wallet ke situs resmi yang terverifikasi melalui akun Twitter proyek."
     },
     {
-      "nama": "Layer-2 DeFi New Project",
+      "nama": "Layer-2 DeFi New Projects",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti panduan testnet di situs resmi proyek dan laporkan bug jika ada. Gunakan email khusus dan wallet kosong (fresh wallet) untuk menghindari risiko drainer."
+      "langkah": "Cari proyek L2 baru di platform seperti Galxe atau Layer3 yang menawarkan misi testnet. Gunakan faucet resmi untuk mendapatkan token testnet dan jangan pernah memasukkan seed phrase di situs manapun."
     }
   ]
 }
