@@ -1,6 +1,6 @@
 {
-  "timestamp": 1796464478.52278,
-  "update_terakhir": "05 Dec 16:54 WIB",
+  "timestamp": 1796475532.994563,
+  "update_terakhir": "05 Dec 19:58 WIB",
   "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan mekanisme poin yang sangat aktif.",
   "items": [
     {
@@ -8,28 +8,28 @@
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet dari Discord resmi dan lakukan transaksi di testnet mereka. Selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama Anda."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di testnet. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
     },
     {
       "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke Base dan berinteraksi dengan dApps populer seperti Aerodrome atau Uniswap. Pastikan hanya berinteraksi dengan link dari situs resmi base.org."
+      "langkah": "Gunakan dApps di jaringan Base dan lakukan bridging aset secara rutin. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menjaga keamanan aset utama."
     },
     {
-      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
+      "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking atau penyediaan likuiditas di protokol ekosistem Solana yang belum rilis token tambahan. Cek kontrak melalui Solscan untuk menghindari token scam."
+      "langkah": "Stake SOL atau gunakan protokol DeFi di ekosistem Solana yang memiliki program poin. Selalu periksa izin (permissions) wallet sebelum menghubungkan ke situs web baru."
     },
     {
-      "nama": "Layer-2 DeFi (Early Testnet)",
+      "nama": "Layer-2 DeFi New Project",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti misi di platform seperti Galxe atau Layer3 yang terafiliasi dengan proyek L2 baru. Selalu verifikasi akun Twitter/Discord proyek untuk menghindari akun phishing."
+      "langkah": "Ikuti panduan testnet di situs resmi proyek dan laporkan bug jika ada. Gunakan email khusus dan wallet kosong (fresh wallet) untuk menghindari risiko drainer."
     }
   ]
 }
