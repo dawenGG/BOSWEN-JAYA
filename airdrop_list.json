@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796514169.695196,
-  "update_terakhir": "06 Dec 06:42 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan blockchain baru sedang agresif memberikan insentif poin untuk menarik likuiditas sebelum peluncuran token.",
+  "timestamp": 1796529443.809604,
+  "update_terakhir": "06 Dec 10:57 WIB",
+  "ringkasan": "Ekosistem Layer-2 dan Solana sedang agresif memberikan insentif poin bagi pengguna awal sebelum peluncuran token.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet dari Discord resmi Monad dan lakukan transaksi di aplikasi ekosistem yang tersedia di testnet. Pastikan hanya berinteraksi dengan dApp yang terverifikasi di situs resmi untuk menghindari phishing."
+      "langkah": "Dapatkan faucet dari Discord resmi Monad dan lakukan transaksi di dApps ekosistem mereka. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
     },
     {
-      "nama": "Base (Onchain Summer/Bridge)",
-      "tipe": "Retroactive",
-      "potensi": "Tinggi",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap secara berkala. Gunakan wallet burner untuk interaksi dApp baru guna mengamankan aset utama Anda."
-    },
-    {
-      "nama": "Solana Ecosystem (Points Program)",
+      "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking SOL atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki program poin. Selalu cek URL situs di Twitter resmi proyek untuk menghindari link scam yang marak di ekosistem Solana."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
+    },
+    {
+      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
+      "tipe": "Poin",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Lakukan staking atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki sistem poin. Selalu periksa URL situs melalui aggregator terpercaya seperti DefiLlama."
     },
     {
       "nama": "Layer-2 DeFi (Early Stage)",
-      "tipe": "Testnet Gratis",
+      "tipe": "Retroactive",
       "potensi": "Sedang",
-      "modal": "Gratis ($0)",
-      "langkah": "Ikuti kampanye testnet di platform seperti Galxe atau Layer3 yang bermitra dengan proyek L2 baru. Jangan pernah memasukkan seed phrase wallet Anda di situs mana pun, cukup hubungkan wallet publik saja."
+      "modal": "Gas Fee Kecil",
+      "langkah": "Cari proyek L2 baru yang baru saja mendapat pendanaan dan lakukan transaksi swap atau bridge secara berkala. Gunakan wallet khusus airdrop yang tidak menyimpan aset dalam jumlah besar."
     }
   ]
 }
