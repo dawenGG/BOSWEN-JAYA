@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796612289.767936,
-  "update_terakhir": "07 Dec 09:58 WIB",
-  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
+  "timestamp": 1796623972.347973,
+  "update_terakhir": "07 Dec 13:12 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat aktif.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti akun resmi di X, pantau pengumuman peluncuran testnet publik, dan berinteraksi dengan dApps di jaringannya. Selalu gunakan wallet khusus testnet dan jangan pernah memasukkan seed phrase di situs pihak ketiga."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan interaksi swap di DEX yang berjalan di testnet. Pastikan hanya akses link dari Twitter resmi untuk menghindari phising."
     },
     {
       "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke Base network dan lakukan transaksi di dApps ekosistem seperti Aerodrome atau memecoin lokal. Pastikan berinteraksi hanya dengan dApps yang terverifikasi di Base.org untuk menghindari phishing."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau memecoin platform. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin loyalitas. Gunakan Phantom Wallet dan periksa ulang URL situs agar tidak terkena drainer wallet."
+      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Selalu verifikasi kontrak pintar melalui Solscan sebelum melakukan staking atau deposit."
     },
     {
       "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek L2 baru di platform agregator seperti L2Beat, lalu lakukan faucet dan swap di testnet mereka. Gunakan burner wallet yang tidak berisi aset utama untuk meminimalisir risiko keamanan."
+      "langkah": "Ikuti kampanye di Galxe atau Zealy yang terafiliasi dengan proyek L2 baru untuk mendapatkan peran awal. Jangan pernah hubungkan wallet utama ke situs yang tidak memiliki reputasi atau audit komunitas."
     }
   ]
 }
