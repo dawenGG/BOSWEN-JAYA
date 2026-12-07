@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796623972.347973,
-  "update_terakhir": "07 Dec 13:12 WIB",
-  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat aktif.",
+  "timestamp": 1796638673.638464,
+  "update_terakhir": "07 Dec 17:17 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan interaksi swap di DEX yang berjalan di testnet. Pastikan hanya akses link dari Twitter resmi untuk menghindari phising."
+      "langkah": "Ikuti akun resmi di X, pantau pengumuman peluncuran testnet publik, dan segera lakukan transaksi di faucet resmi. Hindari link phising di kolom komentar dan hanya gunakan link dari situs resmi monad.xyz."
     },
     {
       "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau memecoin platform. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
+      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan dApps populer seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna menghindari drainer wallet."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Selalu verifikasi kontrak pintar melalui Solscan sebelum melakukan staking atau deposit."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin loyalitas. Selalu cek izin (revoke) smart contract yang telah dihubungkan melalui situs seperti Revoke.cash."
     },
     {
-      "nama": "Layer-2 DeFi (Early Stage)",
+      "nama": "Layer-2 DeFi (Early Phase)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti kampanye di Galxe atau Zealy yang terafiliasi dengan proyek L2 baru untuk mendapatkan peran awal. Jangan pernah hubungkan wallet utama ke situs yang tidak memiliki reputasi atau audit komunitas."
+      "langkah": "Cari proyek L2 baru di platform agregator seperti L2Beat, lalu lakukan swap dan liquidity provision di testnet mereka. Jangan pernah memasukkan seed phrase wallet utama Anda di situs testnet mana pun."
     }
   ]
 }
