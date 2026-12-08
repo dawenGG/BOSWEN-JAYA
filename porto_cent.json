@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 302.0,
-  "update_terakhir": "08 Dec 08:48 WIB",
-  "analisa_terakhir": "BUY (Harga 1.08649) [Mode Simulasi] — EMA20 berada di atas EMA50 dan RSI 57.43 berada dalam rentang konfirmasi beli.",
-  "posisi": {
-    "tipe": "BUY",
-    "entry": 1.08649,
-    "sl": 1.08449,
-    "tp": 1.09049
-  },
+  "saldo_usc": 300.0,
+  "update_terakhir": "08 Dec 20:03 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.08408) — Meskipun EMA20 di atas EMA50, nilai RSI14 sebesar 32.34 berada di luar rentang konfirmasi BUY maupun SELL.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "08 Dec 20:03 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 300.0
+    },
     {
       "waktu": "07 Dec 05:45 WIB",
       "status": "STOP LOSS -2.0 USC",
