@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 300.0,
-  "update_terakhir": "10 Dec 08:25 WIB",
-  "analisa_terakhir": "Tahan posisi BUY (Harga skrg: 1.08792 | SL: 1.08411 | TP: 1.09011)",
-  "posisi": {
-    "tipe": "BUY",
-    "entry": 1.08611,
-    "sl": 1.08411,
-    "tp": 1.09011
-  },
+  "saldo_usc": 298.0,
+  "update_terakhir": "10 Dec 23:44 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.07975) — EMA20 berada di bawah EMA50 tetapi nilai RSI14 sebesar 27.44 berada di bawah batas minimal kriteria SELL.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "10 Dec 23:44 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 298.0
+    },
     {
       "waktu": "08 Dec 20:03 WIB",
       "status": "STOP LOSS -2.0 USC",
