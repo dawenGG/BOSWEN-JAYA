@@ -1,35 +1,35 @@
 {
-  "timestamp": 1796921066.261891,
-  "update_terakhir": "10 Dec 23:44 WIB",
-  "ringkasan": "Perburuan airdrop hari ini berfokus pada pengujian testnet gratis berpotensi tinggi pada Monad dan L2 baru, serta optimasi poin murah di ekosistem Solana dan Base.",
+  "timestamp": 1796977573.335419,
+  "update_terakhir": "11 Dec 15:26 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim token faucet resmi Monad lalu lakukan transaksi swap serta jalankan dApp di ekosistem testnet-nya secara rutin. Selalu gunakan dompet khusus (burner wallet) dan dapatkan link resmi hanya dari saluran Discord terverifikasi."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi di dApps ekosistem Monad. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
     },
     {
-      "nama": "Movement Labs Testnet",
-      "tipe": "Testnet Gratis",
+      "nama": "Base Ecosystem (Onchain Summer)",
+      "tipe": "Retroactive",
       "potensi": "Tinggi",
-      "modal": "Gratis ($0)",
-      "langkah": "Hubungkan dompet ke testnet Movement untuk mencoba fitur swap, bridge, dan guild quest guna mengumpulkan peran (role) komunitas. Hindari memasukkan seed phrase pada situs mana pun dan periksa URL web secara teliti."
+      "modal": "Gas Fee Kecil",
+      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap. Selalu cek kontrak pintar di BaseScan sebelum melakukan approve token."
     },
     {
-      "nama": "Solana Ecosystem Points Program",
+      "nama": "Solana Ecosystem Points",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Sediakan likuiditas minimal atau lakukan transaksi swap pada protokol DeFi Solana yang belum ber-token untuk memupuk poin harian. Pastikan memutus akses akun (revoke approval) pada dApp yang sudah tidak digunakan."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna meminimalisir risiko aset utama."
     },
     {
-      "nama": "Base L2 On-Chain Activity",
-      "tipe": "Retroactive",
+      "nama": "Layer-2 DeFi New Protocol",
+      "tipe": "Testnet Gratis",
       "potensi": "Sedang",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan mint NFT gratis atau interaksi kontrak pintar di ekosistem Base menggunakan biaya gas murah di bawah $1. Waspadai tawaran airdrop palsu di kolom komentar X (Twitter) dan selalu cek kebenaran smart contract."
+      "modal": "Gratis ($0)",
+      "langkah": "Ikuti instruksi di situs web resmi proyek untuk melakukan swap dan penyediaan likuiditas di testnet. Hindari menghubungkan wallet utama ke situs yang tidak memiliki reputasi atau audit komunitas."
     }
   ]
 }
