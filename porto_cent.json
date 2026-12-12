@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 298.0,
-  "update_terakhir": "11 Dec 15:26 WIB",
-  "analisa_terakhir": "BUY (Harga 1.08222) [Mode Simulasi] — EMA20 berada di atas EMA50 dan RSI 65.92 berada dalam rentang target 45-68.",
-  "posisi": {
-    "tipe": "BUY",
-    "entry": 1.08222,
-    "sl": 1.08022,
-    "tp": 1.08622
-  },
+  "saldo_usc": 296.0,
+  "update_terakhir": "12 Dec 09:22 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.07763) — RSI berada di bawah ambang batas 32 yang disyaratkan untuk sinyal SELL, sehingga kondisi pasar belum memenuhi kriteria teknikal.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "12 Dec 09:22 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 296.0
+    },
     {
       "waktu": "10 Dec 23:44 WIB",
       "status": "STOP LOSS -2.0 USC",
