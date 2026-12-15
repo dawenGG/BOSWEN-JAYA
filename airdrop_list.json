@@ -1,35 +1,35 @@
 {
-  "timestamp": 1797256172.92941,
-  "update_terakhir": "14 Dec 20:49 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan blockchain baru sedang agresif memberikan insentif poin untuk menarik likuiditas sebelum peluncuran token.",
+  "timestamp": 1797333584.796341,
+  "update_terakhir": "15 Dec 18:19 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Dapatkan faucet dari Discord resmi mereka dan lakukan interaksi swap di DEX yang berjalan di jaringan Monad. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari scam."
+      "langkah": "Daftar di website resmi Monad dan ikuti misi di Discord atau Zealy. Selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama yang berisi aset besar."
     },
     {
-      "nama": "Base (Onchain Summer)",
+      "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps ekosistem seperti Aerodrome atau mint NFT di Base. Gunakan wallet burner untuk keamanan ekstra saat berinteraksi dengan protokol baru."
+      "langkah": "Bridge ETH ke jaringan Base dan lakukan transaksi di dApps ekosistem seperti Aerodrome atau Uniswap. Pastikan berinteraksi hanya dengan dApps terverifikasi untuk menghindari smart contract scam."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Selalu periksa URL situs melalui situs agregator terpercaya seperti DefiLlama untuk menghindari phishing."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Selalu cek URL situs melalui Twitter resmi proyek untuk menghindari phishing link."
     },
     {
-      "nama": "Layer-2 DeFi New Protocols",
+      "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek L2 baru di platform pendanaan, lakukan bridge testnet dan transaksi swap rutin. Jangan pernah memasukkan seed phrase di situs web manapun, gunakan wallet khusus testnet."
+      "langkah": "Ikuti fase testnet proyek L2 baru dengan melakukan faucet dan swap di platform mereka. Gunakan browser terpisah (seperti Brave/Chrome) khusus untuk aktivitas airdrop agar data tetap aman."
     }
   ]
 }
