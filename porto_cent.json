@@ -1,7 +1,7 @@
 {
   "saldo_usc": 294.0,
-  "update_terakhir": "15 Dec 18:19 WIB",
-  "analisa_terakhir": "SELL (Harga 1.0738) [Mode Simulasi] — EMA20 berada di bawah EMA50 dan RSI 50.37 berada dalam rentang sinyal SELL.",
+  "update_terakhir": "16 Dec 12:51 WIB",
+  "analisa_terakhir": "Tahan posisi SELL (Harga skrg: 1.0737 | SL: 1.0758 | TP: 1.0698)",
   "posisi": {
     "tipe": "SELL",
     "entry": 1.0738,
