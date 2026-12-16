@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 294.0,
-  "update_terakhir": "16 Dec 12:51 WIB",
-  "analisa_terakhir": "Tahan posisi SELL (Harga skrg: 1.0737 | SL: 1.0758 | TP: 1.0698)",
-  "posisi": {
-    "tipe": "SELL",
-    "entry": 1.0738,
-    "sl": 1.0758,
-    "tp": 1.0698
-  },
+  "saldo_usc": 298.0,
+  "update_terakhir": "17 Dec 00:00 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.06703) — RSI berada di bawah ambang batas 32 yang disyaratkan untuk sinyal SELL meskipun EMA20 di bawah EMA50.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "17 Dec 00:00 WIB",
+      "status": "PROFIT +4.0 USC",
+      "saldo": 298.0
+    },
     {
       "waktu": "14 Dec 20:49 WIB",
       "status": "STOP LOSS -2.0 USC",

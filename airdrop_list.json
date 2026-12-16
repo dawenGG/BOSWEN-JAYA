@@ -1,35 +1,35 @@
 {
-  "timestamp": 1797400305.309086,
-  "update_terakhir": "16 Dec 12:51 WIB",
-  "ringkasan": "Fokus ekosistem saat ini bergeser ke infrastruktur L2 dan poin loyalitas di jaringan Solana serta Monad untuk memaksimalkan alokasi airdrop.",
+  "timestamp": 1797440418.786964,
+  "update_terakhir": "17 Dec 00:00 WIB",
+  "ringkasan": "Fokus likuiditas berpindah ke ekosistem Layer-2 dan infrastruktur baru yang menawarkan insentif poin sebelum peluncuran token.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Daftar di website resmi dan ikuti misi di Discord serta Zealy untuk mendapatkan role awal. Pastikan hanya berinteraksi dengan link resmi di Twitter/X mereka untuk menghindari phising."
+      "langkah": "Ikuti faucet di Discord resmi mereka dan lakukan transaksi di dApps yang tersedia di testnet. Waspada link phishing, selalu gunakan link dari Twitter resmi yang terverifikasi."
     },
     {
       "nama": "Base Ecosystem (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap secara rutin. Gunakan wallet burner untuk interaksi dApp baru guna menjaga keamanan aset utama."
+      "langkah": "Bridge ETH ke jaringan Base dan berinteraksi dengan protokol DeFi atau mint NFT di jaringan tersebut. Gunakan wallet burner untuk keamanan ekstra saat berinteraksi dengan dApps baru."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
-      "potensi": "Tinggi",
+      "potensi": "Sedang",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking SOL atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki program poin. Selalu cek izin (revoke) smart contract melalui Revoke.cash setelah berinteraksi."
+      "langkah": "Gunakan protokol DeFi di Solana yang memiliki sistem poin untuk mendapatkan alokasi token di masa depan. Pastikan hanya menghubungkan wallet ke situs yang memiliki volume transaksi tinggi dan komunitas aktif."
     },
     {
-      "nama": "Layer-2 DeFi (Early Stage)",
+      "nama": "Layer-2 DeFi (Early Phase)",
       "tipe": "Testnet Gratis",
-      "potensi": "Sedang",
+      "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Gunakan faucet testnet untuk mencoba fitur swap dan liquidity pool pada protokol L2 baru yang sedang dalam tahap alpha. Jangan pernah memasukkan seed phrase wallet utama ke situs testnet manapun."
+      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru saja mendapat pendanaan dan ikuti fase testnet mereka. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs web apa pun."
     }
   ]
 }
