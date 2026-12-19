@@ -1,8 +1,13 @@
 {
   "saldo_usc": 294.0,
-  "update_terakhir": "19 Dec 06:31 WIB",
-  "analisa_terakhir": "HOLD (Harga 1.06671) — RSI berada di level oversold (21.28) yang berada di bawah rentang syarat SELL (32-55) dan tidak memenuhi kriteria BUY.",
-  "posisi": null,
+  "update_terakhir": "19 Dec 11:54 WIB",
+  "analisa_terakhir": "SELL (Harga 1.0668) [Mode Simulasi] — EMA20 berada di bawah EMA50 dan RSI 44.71 berada dalam rentang area jenuh jual untuk posisi sell.",
+  "posisi": {
+    "tipe": "SELL",
+    "entry": 1.0668,
+    "sl": 1.0688,
+    "tp": 1.0628
+  },
   "riwayat": [
     {
       "waktu": "18 Dec 21:54 WIB",
