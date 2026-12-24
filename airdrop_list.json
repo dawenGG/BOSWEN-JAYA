@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798101606.612644,
-  "update_terakhir": "24 Dec 15:40 WIB",
-  "ringkasan": "Fokus ekosistem Solana dan L2 baru sedang sangat aktif dengan sistem poin sebagai metrik utama alokasi airdrop.",
+  "timestamp": 1798129199.981019,
+  "update_terakhir": "24 Dec 23:19 WIB",
+  "ringkasan": "Fokus ekosistem L2 dan Solana sedang sangat aktif dengan sistem poin sebagai penentu alokasi airdrop utama.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti faucet di Discord resmi mereka dan lakukan transaksi di dApps yang berjalan di testnet Monad. Selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama yang berisi aset."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan transaksi swap di DEX yang berjalan di jaringan Monad. Selalu gunakan wallet burner khusus testnet dan jangan pernah hubungkan wallet utama."
     },
     {
       "nama": "Base (Onchain Summer/Bridge)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan protokol DeFi seperti Aerodrome untuk meningkatkan volume transaksi. Pastikan berinteraksi hanya dengan dApps yang terverifikasi di situs resmi Base.org."
+      "langkah": "Bridge aset ke jaringan Base dan berinteraksi dengan dApps populer seperti Aerodrome atau meminjam aset di Moonwell. Pastikan hanya berinteraksi dengan link dari situs resmi base.org untuk menghindari phishing."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem melalui staking atau lending. Selalu periksa URL situs web melalui Twitter resmi untuk menghindari phising."
+      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift yang memiliki sistem poin untuk mendapatkan alokasi token di masa depan. Cek reputasi protokol di DefiLlama sebelum deposit dan gunakan wallet yang terpisah."
     },
     {
       "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek L2 baru di platform seperti Galxe atau Layer3 yang menawarkan tugas testnet tanpa modal. Verifikasi kontrak pintar melalui block explorer untuk memastikan proyek bukan sekadar copy-paste scam."
+      "langkah": "Cari proyek L2 baru di platform seperti Galxe atau Layer3 yang sedang menjalankan kampanye testnet awal. Verifikasi kontrak pintar melalui block explorer dan hindari memberikan akses 'approve' pada token bernilai tinggi."
     }
   ]
 }

@@ -1,14 +1,19 @@
 {
-  "saldo_usc": 288.0,
-  "update_terakhir": "24 Dec 15:40 WIB",
-  "analisa_terakhir": "Tahan posisi SELL (Harga skrg: 1.06713 | SL: 1.0694 | TP: 1.0634)",
+  "saldo_usc": 286.0,
+  "update_terakhir": "24 Dec 23:19 WIB",
+  "analisa_terakhir": "BUY (Harga 1.07052) [Mode Simulasi] — EMA20 berada di atas EMA50 dan RSI 63.82 berada dalam rentang target pembelian.",
   "posisi": {
-    "tipe": "SELL",
-    "entry": 1.0674,
-    "sl": 1.0694,
-    "tp": 1.0634
+    "tipe": "BUY",
+    "entry": 1.07052,
+    "sl": 1.06852,
+    "tp": 1.07452
   },
   "riwayat": [
+    {
+      "waktu": "24 Dec 23:19 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 286.0
+    },
     {
       "waktu": "23 Dec 21:47 WIB",
       "status": "STOP LOSS -2.0 USC",
