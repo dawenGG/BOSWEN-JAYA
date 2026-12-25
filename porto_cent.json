@@ -1,14 +1,14 @@
 {
-  "saldo_usc": 286.0,
-  "update_terakhir": "25 Dec 09:22 WIB",
-  "analisa_terakhir": "Tahan posisi BUY (Harga skrg: 1.06972 | SL: 1.06852 | TP: 1.07452)",
-  "posisi": {
-    "tipe": "BUY",
-    "entry": 1.07052,
-    "sl": 1.06852,
-    "tp": 1.07452
-  },
+  "saldo_usc": 284.0,
+  "update_terakhir": "26 Dec 00:37 WIB",
+  "analisa_terakhir": "HOLD (Harga 1.06843) — RSI berada di bawah ambang batas untuk kondisi BUY maupun SELL yang ditentukan.",
+  "posisi": null,
   "riwayat": [
+    {
+      "waktu": "26 Dec 00:37 WIB",
+      "status": "STOP LOSS -2.0 USC",
+      "saldo": 284.0
+    },
     {
       "waktu": "24 Dec 23:19 WIB",
       "status": "STOP LOSS -2.0 USC",
