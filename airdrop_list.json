@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798149328.847072,
-  "update_terakhir": "25 Dec 04:55 WIB",
-  "ringkasan": "Fokus hari ini tertuju pada ekosistem Layer-2 dan infrastruktur baru yang sedang agresif memberikan insentif poin sebelum peluncuran token.",
+  "timestamp": 1798165342.572169,
+  "update_terakhir": "25 Dec 09:22 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad saat ini menawarkan peluang airdrop dengan partisipasi aktif melalui poin dan interaksi testnet.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti akun resmi di X dan pantau peluncuran faucet testnet mereka. Pastikan hanya berinteraksi melalui link resmi untuk menghindari phising wallet."
+      "langkah": "Daftar di website resmi dan ikuti faucet testnet untuk berinteraksi dengan dApps di ekosistemnya. Pastikan hanya menggunakan link dari akun Twitter resmi untuk menghindari phising."
     },
     {
-      "nama": "Base (Onchain Summer/Bridge)",
+      "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan bridge resmi Base dan berinteraksi dengan dApps di ekosistemnya. Gunakan wallet burner untuk meminimalisir risiko jika berinteraksi dengan protokol baru."
+      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap secara berkala. Gunakan wallet burner untuk meminimalisir risiko jika berinteraksi dengan protokol baru."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan staking atau penyediaan likuiditas di protokol DeFi yang terafiliasi dengan program poin resmi. Selalu cek audit protokol di DefiLlama sebelum mendepositkan aset."
+      "langkah": "Gunakan protokol DeFi seperti Kamino atau Drift untuk mengumpulkan poin ekosistem melalui staking atau lending. Selalu periksa izin akses wallet (revoke) setelah berinteraksi dengan platform baru."
     },
     {
-      "nama": "New L2 DeFi Protocols",
+      "nama": "Layer-2 DeFi (Early Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek L2 yang baru mendapat pendanaan besar dan selesaikan misi di testnet mereka. Jangan pernah memasukkan seed phrase di situs web manapun, cukup hubungkan wallet kosong."
+      "langkah": "Ikuti kampanye di platform seperti Galxe atau Layer3 yang terafiliasi dengan proyek L2 baru. Hindari menghubungkan wallet utama ke situs yang tidak memiliki reputasi atau audit keamanan."
     }
   ]
 }
