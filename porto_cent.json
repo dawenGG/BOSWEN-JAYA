@@ -1,8 +1,13 @@
 {
   "saldo_usc": 284.0,
-  "update_terakhir": "26 Dec 00:37 WIB",
-  "analisa_terakhir": "HOLD (Harga 1.06843) — RSI berada di bawah ambang batas untuk kondisi BUY maupun SELL yang ditentukan.",
-  "posisi": null,
+  "update_terakhir": "26 Dec 05:43 WIB",
+  "analisa_terakhir": "BUY (Harga 1.06972) [Mode Simulasi] — EMA20 berada di atas EMA50 dan RSI 45.68 berada dalam rentang target pembelian.",
+  "posisi": {
+    "tipe": "BUY",
+    "entry": 1.06972,
+    "sl": 1.06772,
+    "tp": 1.07372
+  },
   "riwayat": [
     {
       "waktu": "26 Dec 00:37 WIB",

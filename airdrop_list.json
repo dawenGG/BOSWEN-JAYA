@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798220232.084518,
-  "update_terakhir": "26 Dec 00:37 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan blockchain berperforma tinggi seperti Monad dan Base sedang menjadi primadona untuk akumulasi poin awal.",
+  "timestamp": 1798238626.956127,
+  "update_terakhir": "26 Dec 05:43 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Pantau website resmi Monad untuk akses faucet dan lakukan transaksi di dApps ekosistemnya. Pastikan hanya berinteraksi dengan link dari akun Twitter resmi untuk menghindari phising."
+      "langkah": "Ikuti akun resmi di X, pantau pengumuman testnet, dan klaim faucet di Discord resmi mereka. Pastikan hanya berinteraksi dengan link dari situs web resmi untuk menghindari phising."
     },
     {
       "nama": "Base (Onchain Summer/Bridge)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap. Selalu cek URL di situs resmi base.org dan jangan pernah berikan seed phrase."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps di ekosistemnya seperti Aerodrome atau Uniswap. Selalu cek URL situs di CoinGecko agar tidak terjebak dApp palsu."
     },
     {
       "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin loyalitas. Gunakan wallet burner untuk berinteraksi dengan protokol baru guna meminimalisir risiko aset utama."
+      "langkah": "Gunakan protokol DeFi di Solana seperti Kamino atau Drift untuk mengumpulkan poin ekosistem. Gunakan wallet burner (dompet khusus) untuk meminimalisir risiko jika terjadi smart contract exploit."
     },
     {
-      "nama": "Layer-2 DeFi New Protocols",
+      "nama": "Layer-2 DeFi New Projects",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru mendapat pendanaan dan ikuti misi di platform seperti Galxe atau Layer3. Verifikasi kontrak pintar melalui block explorer sebelum melakukan approve token."
+      "langkah": "Cari proyek L2 baru di platform seperti Galxe atau Layer3, lalu selesaikan tugas sosial dan interaksi testnet. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs web proyek apa pun."
     }
   ]
 }
