@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798381420.137913,
-  "update_terakhir": "27 Dec 21:23 WIB",
-  "ringkasan": "Fokus ekosistem L2 dan Solana sedang sangat aktif dengan sistem poin sebagai metrik utama alokasi airdrop masa depan.",
+  "timestamp": 1798400154.511874,
+  "update_terakhir": "28 Dec 02:35 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan mekanisme poin yang sangat aktif.",
   "items": [
     {
       "nama": "Monad Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Daftar di website resmi dan ikuti faucet testnet untuk berinteraksi dengan dApps di ekosistemnya. Pastikan hanya menggunakan wallet burner dan hindari menghubungkan wallet utama Anda."
+      "langkah": "Dapatkan faucet di Discord resmi mereka dan lakukan interaksi swap di DEX yang berjalan di testnet. Pastikan hanya berinteraksi dengan link dari Twitter resmi untuk menghindari phising."
     },
     {
-      "nama": "Base Ecosystem (Bridge & DeFi)",
+      "nama": "Base Ecosystem (Base Points)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Base dan gunakan protokol DeFi seperti Aerodrome untuk meningkatkan volume transaksi. Selalu verifikasi URL dApp melalui Twitter resmi untuk menghindari phising."
+      "langkah": "Bridge aset ke jaringan Base dan gunakan dApps populer seperti Aerodrome atau Uniswap. Gunakan wallet burner untuk meminimalisir risiko jika berinteraksi dengan dApps baru."
     },
     {
-      "nama": "Solana Ecosystem Points Program",
+      "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan protokol liquid staking atau lending di Solana yang memiliki program poin aktif. Gunakan wallet seperti Phantom dan periksa izin akses (permissions) secara berkala."
+      "langkah": "Stake SOL atau gunakan protokol lending di ekosistem Solana yang memiliki program poin. Selalu cek alamat kontrak di Solscan sebelum melakukan transaksi untuk menghindari token scam."
     },
     {
       "nama": "Layer-2 DeFi Early Testnet",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti fase testnet proyek L2 baru dengan melakukan swap dan penyediaan likuiditas menggunakan faucet token. Jangan pernah memasukkan seed phrase di situs web mana pun."
+      "langkah": "Ikuti panduan di situs resmi proyek untuk melakukan bridge dan swap di testnet mereka. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs web yang mencurigakan."
     }
   ]
 }
