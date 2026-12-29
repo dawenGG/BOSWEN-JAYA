@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798561690.64602,
-  "update_terakhir": "29 Dec 23:28 WIB",
-  "ringkasan": "Fokus hari ini tertuju pada ekosistem L2 dan blockchain berkinerja tinggi yang sedang gencar memberikan insentif poin sebelum peluncuran token.",
+  "timestamp": 1798584000.12995,
+  "update_terakhir": "30 Dec 05:40 WIB",
+  "ringkasan": "Fokus ekosistem Solana, Base, dan Monad sedang mendominasi narasi airdrop dengan sistem poin yang sangat menguntungkan bagi partisipan awal.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti akun resmi di X, pantau pengumuman peluncuran testnet publik, dan berinteraksi dengan dApps di ekosistemnya. Pastikan selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama yang berisi aset besar."
+      "langkah": "Ikuti akun resmi Monad di X dan pantau peluncuran testnet publik untuk berinteraksi dengan dApps mereka. Pastikan hanya menggunakan wallet burner dan jangan pernah hubungkan wallet utama Anda."
     },
     {
-      "nama": "Base (Onchain Summer/Poin)",
+      "nama": "Base (Onchain Summer)",
       "tipe": "Retroactive",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Bridge ETH ke jaringan Base dan lakukan transaksi rutin di dApps seperti Aerodrome atau Uniswap. Waspada terhadap link phishing, pastikan selalu mengakses situs melalui link resmi di Base.org."
+      "langkah": "Bridge ETH ke jaringan Base dan lakukan transaksi rutin di protokol DeFi seperti Aerodrome atau Uniswap. Selalu verifikasi URL situs melalui portal resmi base.org untuk menghindari phishing."
     },
     {
-      "nama": "Solana Ecosystem (MarginFi/Kamino)",
+      "nama": "Solana Ecosystem (Points Program)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Deposit aset atau lakukan lending/borrowing di platform DeFi berbasis Solana untuk mengumpulkan poin. Selalu cek izin (permissions) wallet sebelum melakukan transaksi untuk menghindari drainer."
+      "langkah": "Gunakan protokol DeFi yang terintegrasi dengan sistem poin Solana seperti Kamino atau Drift untuk mendapatkan alokasi. Gunakan Phantom Wallet dan periksa izin akses (revoke) secara berkala di Revoke.cash."
     },
     {
-      "nama": "Layer-2 DeFi (New Projects)",
+      "nama": "Layer-2 DeFi (Early Stage)",
       "tipe": "Testnet Gratis",
       "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru mendapat pendanaan, lalu coba fitur swap dan liquidity provision di testnet. Gunakan wallet khusus testnet dan jangan pernah memasukkan seed phrase di situs manapun."
+      "langkah": "Cari proyek L2 baru di platform seperti Galxe atau Layer3 yang menyediakan faucet testnet gratis. Gunakan email khusus untuk pendaftaran dan hindari memberikan seed phrase kepada siapa pun."
     }
   ]
 }
