@@ -1,6 +1,6 @@
 {
-  "timestamp": 1798806690.447927,
-  "update_terakhir": "01 Jan 19:31 WIB",
+  "timestamp": 1798836403.226647,
+  "update_terakhir": "02 Jan 03:46 WIB",
   "ringkasan": "Fokus utama hari ini adalah ekosistem Layer-2 dan infrastruktur blockchain baru yang sedang agresif memberikan insentif poin sebelum peluncuran token.",
   "items": [
     {
@@ -8,28 +8,28 @@
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Daftar di website resmi Monad dan ikuti misi di Discord untuk mendapatkan peran awal. Pastikan hanya berinteraksi dengan link resmi di Twitter terverifikasi untuk menghindari phishing."
+      "langkah": "Daftar di website resmi Monad dan ikuti misi di Discord/Galxe mereka. Selalu gunakan wallet burner dan jangan pernah hubungkan wallet utama yang berisi aset besar."
     },
     {
-      "nama": "Berachain (Artio Testnet)",
-      "tipe": "Testnet Gratis",
-      "potensi": "Tinggi",
-      "modal": "Gratis ($0)",
-      "langkah": "Claim faucet di situs resmi dan lakukan swap atau penyediaan likuiditas di DEX mereka. Selalu gunakan wallet burner (kosong) saat mencoba dApps baru untuk keamanan aset utama."
-    },
-    {
-      "nama": "Sonic (Fantom L2)",
-      "tipe": "Retroactive",
-      "potensi": "Sedang",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Bridge aset ke jaringan Sonic dan gunakan dApps yang tersedia di ekosistem mereka untuk mengumpulkan poin. Cek smart contract melalui block explorer untuk memastikan legitimasi platform."
-    },
-    {
-      "nama": "Kamino Finance (Solana Ecosystem)",
+      "nama": "Base (Onchain Summer/Poin)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Lakukan deposit atau lending di platform Kamino untuk mengumpulkan poin Season terbaru. Pastikan akses melalui link bookmark yang benar dan jangan pernah berikan seed phrase kepada siapapun."
+      "langkah": "Bridge aset ke jaringan Base dan berinteraksi dengan dApps ekosistem seperti Aerodrome atau Uniswap. Pastikan hanya berinteraksi dengan dApps yang terverifikasi di situs resmi Base."
+    },
+    {
+      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
+      "tipe": "Retroactive",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Lakukan staking atau penyediaan likuiditas pada protokol DeFi di jaringan Solana yang belum memiliki token. Verifikasi smart contract melalui platform seperti DefiLlama untuk menghindari protokol scam."
+    },
+    {
+      "nama": "Layer-2 DeFi New Protocols",
+      "tipe": "Testnet Gratis",
+      "potensi": "Sedang",
+      "modal": "Gratis ($0)",
+      "langkah": "Cari proyek DeFi baru di jaringan L2 yang baru meluncurkan testnet dan lakukan swap atau add liquidity menggunakan faucet. Gunakan browser anti-detect dan jangan pernah memasukkan seed phrase di situs mana pun."
     }
   ]
 }
