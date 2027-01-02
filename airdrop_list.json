@@ -1,35 +1,35 @@
 {
-  "timestamp": 1798880355.065683,
-  "update_terakhir": "02 Jan 15:59 WIB",
-  "ringkasan": "Fokus hari ini tertuju pada ekosistem Layer-2 dan infrastruktur Solana yang sedang agresif memberikan insentif poin bagi pengguna awal.",
+  "timestamp": 1798906055.779656,
+  "update_terakhir": "02 Jan 23:07 WIB",
+  "ringkasan": "Fokus hari ini tertuju pada ekosistem Layer-2 dan infrastruktur blockchain baru yang sedang gencar memberikan insentif poin sebelum peluncuran token.",
   "items": [
     {
       "nama": "Monad (Testnet)",
       "tipe": "Testnet Gratis",
       "potensi": "Tinggi",
       "modal": "Gratis ($0)",
-      "langkah": "Ikuti faucet di Discord resmi mereka dan lakukan transaksi di dApps yang tersedia di testnet. Pastikan hanya berinteraksi dengan link dari kanal resmi untuk menghindari phishing."
+      "langkah": "Daftar di situs resmi Monad dan ikuti misi di Discord atau Zealy untuk mendapatkan role awal. Pastikan hanya berinteraksi dengan link resmi di Twitter terverifikasi untuk menghindari phising."
     },
     {
-      "nama": "Sonic (Solana L2)",
+      "nama": "Base Ecosystem (Onchain Summer)",
+      "tipe": "Retroactive",
+      "potensi": "Tinggi",
+      "modal": "Gas Fee Kecil",
+      "langkah": "Bridge ETH ke jaringan Base dan gunakan dApps seperti Aerodrome atau mint NFT di Base. Gunakan wallet burner yang terpisah dari aset utama untuk keamanan maksimal."
+    },
+    {
+      "nama": "Solana Ecosystem (Jito/Kamino/Drift)",
       "tipe": "Poin",
       "potensi": "Tinggi",
       "modal": "Gas Fee Kecil",
-      "langkah": "Hubungkan wallet Solana ke portal Sonic Odyssey dan selesaikan tugas harian untuk mengumpulkan poin. Gunakan wallet burner (kosong) demi keamanan aset utama Anda."
+      "langkah": "Lakukan staking atau penyediaan likuiditas di protokol DeFi berbasis Solana yang memiliki sistem poin. Selalu cek kontrak pintar melalui platform audit seperti DeFiLlama sebelum deposit."
     },
     {
-      "nama": "Base Ecosystem (Bridge & DeFi)",
-      "tipe": "Retroactive",
-      "potensi": "Sedang",
-      "modal": "Gas Fee Kecil",
-      "langkah": "Gunakan bridge resmi ke Base dan lakukan swap di DEX terpercaya seperti Aerodrome untuk meningkatkan volume transaksi. Selalu cek URL situs agar tidak terjebak situs kloning."
-    },
-    {
-      "nama": "Berachain (Testnet)",
+      "nama": "Layer-2 DeFi New Protocols",
       "tipe": "Testnet Gratis",
-      "potensi": "Tinggi",
+      "potensi": "Sedang",
       "modal": "Gratis ($0)",
-      "langkah": "Klaim token testnet melalui faucet resmi dan lakukan interaksi pada BEX serta Honey vault. Hindari memberikan akses 'approve' pada smart contract yang mencurigakan."
+      "langkah": "Gunakan faucet testnet untuk melakukan swap dan add liquidity di protokol baru yang baru mendapat pendanaan. Jangan pernah memasukkan seed phrase wallet utama Anda ke situs web testnet mana pun."
     }
   ]
 }
